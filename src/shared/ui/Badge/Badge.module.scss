@@ -1,0 +1,33 @@
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #000;
+  animation: pulse 2s ease-in-out infinite;
+  
+  &.low {
+    background-color: var(--color-threat-low);
+  }
+  
+  &.medium {
+    background-color: var(--color-threat-medium);
+  }
+  
+  &.high {
+    background-color: var(--color-threat-high);
+  }
+  
+  &.critical {
+    background-color: var(--color-threat-critical);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}

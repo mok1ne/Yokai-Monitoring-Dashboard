@@ -1,0 +1,18 @@
+.container {
+  min-height: 100vh;
+  padding: var(--spacing-lg);
+}
+
+.main {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  font-size: 1.5rem;
+  color: var(--color-text-secondary);
+}
